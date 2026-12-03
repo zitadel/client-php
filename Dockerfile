@@ -1,4 +1,4 @@
-FROM composer/composer:2@sha256:b7ef481cbd284d30761fa6b29c0ec4e5fa56ecc7d77632f8151c513ca5214750
+FROM composer/composer:2@sha256:a56847da3e25d17432fb33a49764b0971fff4f9f9276a42d37973558b2ad308f
 
 WORKDIR /app
 
